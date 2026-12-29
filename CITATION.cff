@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Si usa este software, por favor cítelo como se indica a continuación. / If you use this software, please cite it as below."
+title: "ProyeccionContactoGeologico: projection of geological contacts onto a DEM"
+type: software
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/Galoutpl/ProyeccionContactoGeologico"
+authors:
+  - family-names: "Guamán Jaramillo"
+    given-names: "Galo"
+    orcid: "https://orcid.org/0000-0001-7854-8365"
+    affiliation: "Universidad Técnica Particular de Loja (UTPL), Departamento de Geociencias, Loja, Ecuador"
+abstract: >-
+  Herramienta para proyectar contactos geológicos sobre un modelo digital de elevación (MDE)
+  a partir de un plano estructural, con tres métodos: tres puntos, un punto con buzamiento y
+  dirección de buzamiento (dip / dip direction), y ajuste de plano por mínimos cuadrados.
+  Basada en el problema de los tres puntos. / Tool that projects geological contacts onto a
+  digital elevation model (DEM) from a structural plane, with three methods: three points,
+  one point with dip and dip direction, and least-squares plane fitting. Based on the
+  three-point problem.
+keywords:
+  - structural geology
+  - geological mapping
+  - geological contacts
+  - three-point problem
+  - DEM
+  - dip
